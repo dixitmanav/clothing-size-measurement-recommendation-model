@@ -1,0 +1,20 @@
+{
+  "151557706": 
+    [(5, "The group explains the given dataset and gives descriptions of different statistics in dataset."),
+     (5, "The group describes their task of genre prediction and involve models relevant to the course content."),
+     (5, "The group uses a linear logistic regression model and excellently explains and justifies their use of this model."),
+     (5, "Describe multiple other literatures and answer all required questions in assignment."),
+     (5, "Provided the results along with interpretation of the model.")],
+  "151581431": 
+    [(5, "The group explains the given dataset and gives descriptions of different statistics in the given dataset as well as mentions other properties."),
+     (5, "Mention how they processed the data and how they will evaluate their model. Mention that they will predict ratings"),
+     (5, "Describes the model and how it uses ridge regression. Also mention how they optimized it and problems that they ran into."),
+     (5, "The group provides relevant literature and mention how their dataset was built. They describe other studies performed on their topic."),
+     (5, "Provide the final results, an interpretation of their model and how it performed against others.")],
+  "151583782": 
+    [(5, "Give a good description of the recipe dataset and provide many basic statistics on the data."),
+     (5, "Mention the tasks of predicting ratings based on reviews. Describe the reason for using the MSE to validate their model because it will be regression"),
+     (5, "Mention the sentiment analysis model and how it was optimized through the ngrams. Describe scalability issues and how they avoid them."),
+     (5, "Group describes how they obtained dataset from another study. Describe all the studies done on this topic as well as mention one that uses a similar technique."),
+     (5, "Provide the results from their model and offer potential improvements. They also interpret their parameters very well.")]
+}
